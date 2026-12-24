@@ -1,5 +1,5 @@
-const CLIENT_ID = "DEINE_WEB_CLIENT_ID.apps.googleusercontent.com";
-const SPREADSHEET_ID = "DEINE_SPREADSHEET_ID";
+const CLIENT_ID = "310921051091-ap90s5sbnrs3tiot3ch2u0c3dqqqge6n.apps.googleusercontent.com";
+const SPREADSHEET_ID = "1q6S5KIsAQb1h_vx993VSZ1PwAxO_ezEv2cgdsEe-nqY";
 const SCOPE = "https://www.googleapis.com/auth/spreadsheets";
 
 let accessToken = null;
